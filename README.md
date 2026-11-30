@@ -68,13 +68,16 @@ You'll get all my contact info from the card!
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Python                   1 hr 48 mins        █████████████████░░░░░░░░   68.57 % 
+Markdown                 45 mins             ███████░░░░░░░░░░░░░░░░░░   28.96 % 
+Text                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      2 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 29/11/2026 06:25:17 UTC
+ Last Updated on 30/11/2026 07:05:31 UTC
 <!--END_SECTION:waka-->
 
