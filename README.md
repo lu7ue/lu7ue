@@ -58,7 +58,7 @@ You'll get all my contact info from the card!
 <h3>Development Breakdown</h3>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-553%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-553%20hrs%2030%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-844.66%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -68,17 +68,17 @@ You'll get all my contact info from the card!
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Python                   1 hr 48 mins        █████████████████░░░░░░░░   67.53 % 
-Markdown                 45 mins             ███████░░░░░░░░░░░░░░░░░░   28.52 % 
-Text                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
-Go                       2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Go                       3 hrs 36 mins       ████████████░░░░░░░░░░░░░   48.18 % 
+Python                   2 hrs 52 mins       ██████████░░░░░░░░░░░░░░░   38.44 % 
+Markdown                 52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.72 % 
+JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+Text                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
 
 💻 Operating System: 
-Mac                      2 hrs 41 mins       █████████████████████████   100.00 % 
+Mac                      7 hrs 29 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 01/12/2026 15:03:28 UTC
+ Last Updated on 02/12/2026 20:47:17 UTC
 <!--END_SECTION:waka-->
 
