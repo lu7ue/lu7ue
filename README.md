@@ -58,9 +58,9 @@ You'll get all my contact info from the card!
 <h3>Development Breakdown</h3>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-580%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-582%20hrs%2010%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-848.16%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-847.61%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -68,18 +68,18 @@ You'll get all my contact info from the card!
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Go                       19 hrs 34 mins      ███████████████████░░░░░░   77.03 % 
-Markdown                 1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-Other                    1 hr 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
-Git Config               55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
-HTML                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
+Go                       17 hrs 49 mins      ███████████████████░░░░░░   75.31 % 
+Markdown                 1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
+Other                    1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.43 % 
+Git Config               55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+HTML                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
 
 💻 Operating System: 
-Windows                  19 hrs 54 mins      ████████████████████░░░░░   78.34 % 
-Mac                      5 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   21.66 % 
+Windows                  19 hrs 54 mins      █████████████████████░░░░   84.08 % 
+Mac                      3 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
 ```
 
 
- Last Updated on 09/12/2026 10:25:46 UTC
+ Last Updated on 10/12/2026 13:45:06 UTC
 <!--END_SECTION:waka-->
 
