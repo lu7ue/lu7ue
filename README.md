@@ -68,18 +68,18 @@ You'll get all my contact info from the card!
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Go                       8 hrs 3 mins        ████████████████░░░░░░░░░   64.41 % 
-Markdown                 1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
-Other                    1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
-JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
-Git Config               18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+Go                       4 hrs 3 mins        █████████████░░░░░░░░░░░░   53.18 % 
+Markdown                 1 hr 31 mins        █████░░░░░░░░░░░░░░░░░░░░   19.86 % 
+Other                    1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   19.44 % 
+Git Config               17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+JSON                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
 
 💻 Operating System: 
-Windows                  8 hrs 52 mins       ██████████████████░░░░░░░   70.88 % 
-Mac                      3 hrs 38 mins       ███████░░░░░░░░░░░░░░░░░░   29.12 % 
+Windows                  4 hrs               █████████████░░░░░░░░░░░░   52.35 % 
+Mac                      3 hrs 38 mins       ████████████░░░░░░░░░░░░░   47.65 % 
 ```
 
 
- Last Updated on 12/12/2026 14:08:56 UTC
+ Last Updated on 13/12/2026 12:26:08 UTC
 <!--END_SECTION:waka-->
 
