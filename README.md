@@ -68,15 +68,14 @@ You'll get all my contact info from the card!
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Go                       2 hrs 18 mins       ███████████████████████░░   93.43 % 
-JSON                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
-Markdown                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+Go                       37 mins             █████████████████████████   98.37 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
 
 💻 Operating System: 
-Mac                      2 hrs 28 mins       █████████████████████████   100.00 % 
+Mac                      37 mins             █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 15/12/2026 18:59:16 UTC
+ Last Updated on 16/12/2026 11:24:55 UTC
 <!--END_SECTION:waka-->
 
