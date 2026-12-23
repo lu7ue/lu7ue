@@ -60,7 +60,7 @@ You'll get all my contact info from the card!
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-582%20hrs%2048%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-848.16%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-854.34%20thousand%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -68,13 +68,16 @@ You'll get all my contact info from the card!
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 50 mins             ████████████████░░░░░░░░░   65.72 % 
+Git Config               15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
+TypeScript               10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.82 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  1 hr 17 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 22/12/2026 06:00:13 UTC
+ Last Updated on 23/12/2026 05:22:02 UTC
 <!--END_SECTION:waka-->
 
