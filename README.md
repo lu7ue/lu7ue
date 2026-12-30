@@ -68,16 +68,13 @@ You'll get all my contact info from the card!
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Markdown                 50 mins             ████████████████░░░░░░░░░   65.72 % 
-Git Config               15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.73 % 
-TypeScript               10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.82 % 
-Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  1 hr 17 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
- Last Updated on 29/12/2026 06:29:02 UTC
+ Last Updated on 30/12/2026 05:35:25 UTC
 <!--END_SECTION:waka-->
 
